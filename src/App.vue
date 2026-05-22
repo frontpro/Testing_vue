@@ -50,7 +50,7 @@ const fetchData = async () => {
   error.value = null
   
   try {
-    // محاكاة API (يمكن استبدالها برابط حقيقي)
+ 
     await new Promise(resolve => setTimeout(resolve, 1000))
     
     metrics.value = [
@@ -97,7 +97,7 @@ body { margin: 0; background: #f8fafc; direction: rtl; }
 header h1 { margin: 0; color: #0f172a; font-size: 1.8rem; }
 .subtitle { color: #64748b; margin-top: 0.3rem; }
 .update-info { display: inline-block; margin-top: 0.5rem; font-size: 0.85rem; color: #64748b; background: #f1f5f9; padding: 0.3rem 0.8rem; border-radius: 20px; }
-/* إعداد افتراضي للشاشات الصغيرة: كرت واحد فقط */
+
 .grid { 
   display: grid; 
   grid-template-columns: 1fr; 
@@ -105,7 +105,7 @@ header h1 { margin: 0; color: #0f172a; font-size: 1.8rem; }
   margin: 1.5rem 0; 
 }
 
-/* للشاشات الكبيرة (عرض أكثر من 600 بكسل): كرتين في الصف */
+
 @media (min-width: 600px) {
   .grid {
     grid-template-columns: repeat(2, 1fr); 
